@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test name="Test(failed)">
+    <classes>
+      <class name="TestCases.TC_loginpageFunc">
+        <methods>
+          <include name="setupConfig"/>
+          <include name="beforeMethod"/>
+          <include name="TC3_loginpageFunc"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- TestCases.TC_loginpageFunc -->
+      <class name="TestCases.TC_homepageUICheck">
+        <methods>
+          <include name="TC4_homepageUICheck"/>
+          <include name="setupConfig"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- TestCases.TC_homepageUICheck -->
+      <class name="TestCases.TC_homepageTitleCheck">
+        <methods>
+          <include name="f"/>
+          <include name="setupConfig"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- TestCases.TC_homepageTitleCheck -->
+      <class name="TestCases.TC_loginpage_titleCheck">
+        <methods>
+          <include name="TC_1_loginpage_titlecheck"/>
+          <include name="setupConfig"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- TestCases.TC_loginpage_titleCheck -->
+      <class name="TestCases.TC_loginpageUICheck">
+        <methods>
+          <include name="TC2_loginpageUICheck"/>
+          <include name="setupConfig"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- TestCases.TC_loginpageUICheck -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
